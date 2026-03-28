@@ -1,0 +1,51 @@
+/* Action Buttons */
+.icon-button.green,
+.icon-button.red,
+.icon-button.orange {
+  transition: 0.2s linear;
+}
+.icon-button.red:hover {
+  background-color: red;
+  color: white;
+}
+.icon-button.green:hover {
+  background-color: green;
+  color: white;
+}
+.icon-button.orange:hover {
+  background-color: orange;
+  color: white;
+}
+/* === Action Buttons === */
+
+/* ToDos */
+.todos {
+  overflow: auto;
+  max-height: 40vh;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 0px 15px 1px #ccc;
+  border-radius: 8px;
+  background-color: eee;
+}
+.todos::-webkit-scrollbar {
+  width: 7px;
+}
+.todos::-webkit-scrollbar-thumb {
+  background-color: skyblue;
+  border-radius: 10px;
+}
+/* === ToDos === */
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header-buttons {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+  .header-buttons .ToggleButton {
+    width: 100%;
+  }
+}
+/* === Responsive Design === */
